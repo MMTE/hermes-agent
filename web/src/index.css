@@ -55,6 +55,35 @@
 }
 
 /* ------------------------------------------------------------------ */
+/* Vazirmatn — Persian UI font, applied ONLY for html[lang="fa"] so    */
+/* every other locale keeps the theme font.                            */
+/* SIL OFL 1.1; licence text beside it: public/fonts-vazirmatn/.       */
+/* ------------------------------------------------------------------ */
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts-vazirmatn/Vazirmatn-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts-vazirmatn/Vazirmatn-Bold.woff2') format('woff2');
+}
+
+html[lang='fa'] body,
+html[lang='fa'] input,
+html[lang='fa'] textarea,
+html[lang='fa'] button,
+html[lang='fa'] select {
+  font-family: 'Vazirmatn', var(--theme-font-sans);
+}
+
+/* ------------------------------------------------------------------ */
 /* Hermes Agent — Nous DS with the LENS_0 (Hermes teal) palette applied
    statically as the default dashboard theme. */
 /* ------------------------------------------------------------------ */
