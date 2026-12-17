@@ -1938,6 +1938,36 @@ body.guest-pointer-lock :is(webview, iframe) {
   text-align: start;
 }
 
+/* ------------------------------------------------------------------ */
+/* Vazirmatn — Persian UI font, applied ONLY for lang="fa" so every     */
+/* other locale keeps the theme font.                                   */
+/* SIL OFL 1.1; licence text beside it: public/fonts-vazirmatn/.        */
+/* ------------------------------------------------------------------ */
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts-vazirmatn/Vazirmatn-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts-vazirmatn/Vazirmatn-Bold.woff2') format('woff2');
+}
+
+html[lang='fa'] body,
+html[lang='fa'] input,
+html[lang='fa'] textarea,
+html[lang='fa'] button,
+html[lang='fa'] select,
+[data-slot='composer-rich-input']:lang(fa) {
+  font-family: 'Vazirmatn', var(--dt-font-sans);
+}
+
 /* Keyed on the UI language, not installed fonts: PingFang/YaHei ship on every
    Mac/Windows box and would restyle Latin text for everyone. CJK-first is what
    makes shared codepoints (…—“”) render full-width. */
